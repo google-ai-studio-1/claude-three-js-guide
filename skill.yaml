@@ -1,0 +1,5 @@
+name: "claude-three-js-guide"
+title: "Claude three.js guide"
+description: "Build and fix three.js 3D models and scenes using the full official documentation bundled as a reference, with a spec, blockout, and render-verification workflow."
+category: "Work and knowledge"
+include_in_prompt: false
